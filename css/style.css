@@ -1,0 +1,122 @@
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom, #0b1d2a, #1e3a5f);
+  color: #f5faff;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Snowflakes */
+.snowflake {
+  position: fixed;
+  top: -10px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  pointer-events: none;
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) translateX(0); }
+  100% { transform: translateY(100vh) translateX(50px); }
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(4px);
+}
+
+nav a {
+  color: #cce6ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  transform: scale(1.05);
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #e0f7ff;
+  text-shadow: 0 0 10px #99d6ff;
+}
+
+.hero h2 {
+  font-weight: 300;
+  margin-top: 0.5rem;
+  color: #cceeff;
+}
+
+/* Main Content */
+.content {
+  max-width: 900px;
+  margin: auto;
+  padding: 3rem 1.5rem;
+}
+
+/* Assignment Grid */
+.assignment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.assignment-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  text-align: center;
+  border-radius: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(173, 216, 255, 0.2);
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+
+.assignment-card:hover {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 30px rgba(173, 216, 255, 0.4);
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  color: #cce6ff;
+}
+
+/* PDF iframe styling */
+iframe {
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(173, 216, 255, 0.3);
+}
+
+/* Video styling */
+video {
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(173, 216, 255, 0.3);
+}
